@@ -2,6 +2,8 @@
 
 WordPress & Next.js developer in Dhaka, Bangladesh. For nine years I've built and rebuilt websites for businesses in the US, Canada, the UK and Australia — 250+ projects, Top Rated on Upwork.
 
+I'm also co-founder and CTO of [Evertech IT](https://evertechit.com), where I lead the technical side.
+
 **What I do**
 - **New sites** — from your design (Figma, PSD, HTML) or from an idea, as editable WordPress or fast Next.js
 - **Rescues** — hacked sites, slow sites, broken forms and plugins, technical SEO
